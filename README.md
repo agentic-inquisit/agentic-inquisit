@@ -8,8 +8,9 @@
 | [Pluggable Agents](https://github.com/agentic-inquisit/Pluggable-Agents) | Stateful Multi-Agent System with LangGraph. |
 
 <p>
-  <a href="https://github.com/agentic-inquisit/QuickEmbed"><img src="https://raw.githubusercontent.com/agentic-inquisit/QuickEmbed/main/docs/demo.svg" height="240"></a>
-  <a href="https://github.com/agentic-inquisit/Positional-Encoding-and-Neural-Rendering-from-Images"><img src="https://raw.githubusercontent.com/agentic-inquisit/Positional-Encoding-and-Neural-Rendering-from-Images/main/nerf_turntable.gif"  height="240"></a> 
+  <a href="https://github.com/agentic-inquisit/sentinel-cloud-vision"><img src="https://raw.githubusercontent.com/agentic-inquisit/sentinel-cloud-vision/main/experiments/results/frcnn_stages_beans_angular_leaf_spot_0/03_fpn.png" height="340"></a>
+  <!-- <a href="https://github.com/agentic-inquisit/QuickEmbed"><img src="https://raw.githubusercontent.com/agentic-inquisit/QuickEmbed/main/docs/demo.svg" height="340"></a>
+  <a href="https://github.com/agentic-inquisit/Positional-Encoding-and-Neural-Rendering-from-Images"><img src="https://raw.githubusercontent.com/agentic-inquisit/Positional-Encoding-and-Neural-Rendering-from-Images/main/nerf_turntable.gif"  height="240"></a>  -->
 </p>
 
 ## Activity
