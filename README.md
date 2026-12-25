@@ -17,7 +17,7 @@ See the platform in action! Click the preview for a full walkthrough of the core
   <a href="https://github.com/agentic-inquisit/QuickEmbed"><img src="https://raw.githubusercontent.com/agentic-inquisit/QuickEmbed/main/docs/demo.svg" height="340"></a>
 </p>
 
-<img width="400" height="570" alt="image" src="https://github.com/user-attachments/assets/7c562a10-e6c9-40c7-a971-5fe3317e2e17" />
+<!-- <img width="400" height="570" alt="image" src="https://github.com/user-attachments/assets/7c562a10-e6c9-40c7-a971-5fe3317e2e17" /> -->
 <!-- 
 ## Activity
 
